@@ -115,6 +115,7 @@ python scripts/04_collect_public_reviews.py
 Word报告：
 
 - `output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程报告.docx`
+- `output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程作业_模板版.docx`
 
 ## 方法说明
 
