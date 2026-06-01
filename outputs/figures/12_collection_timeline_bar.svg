@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#FFFFFF"/>
+<text x="40" y="48" font-family="Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#1F2937">数据处理批次留痕</text>
+<text x="42" y="78" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#6B7280">用批次时间轴展示从原始评论到实验数据集的处理过程</text>
+<line x1="90" x2="1130" y1="625.0" y2="625.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="630.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">0</text>
+<line x1="90" x2="1130" y1="525.0" y2="525.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="530.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">10</text>
+<line x1="90" x2="1130" y1="425.0" y2="425.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="430.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">20</text>
+<line x1="90" x2="1130" y1="325.0" y2="325.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="330.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">30</text>
+<line x1="90" x2="1130" y1="225.0" y2="225.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="230.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">40</text>
+<line x1="90" x2="1130" y1="125.0" y2="125.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="130.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">50</text>
+<rect x="100.4" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="123.8" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(123.8,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:00</text>
+<rect x="157.6" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="181.0" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(181.0,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:05</text>
+<rect x="214.8" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="238.2" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(238.2,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:10</text>
+<rect x="272.0" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="295.4" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(295.4,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:15</text>
+<rect x="329.2" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="352.6" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(352.6,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:20</text>
+<rect x="386.4" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="409.8" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(409.8,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:25</text>
+<rect x="443.6" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="467.0" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(467.0,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:30</text>
+<rect x="500.8" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="524.2" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(524.2,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:35</text>
+<rect x="558.0" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="581.4" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(581.4,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:40</text>
+<rect x="615.2" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="638.6" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(638.6,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:45</text>
+<rect x="672.4" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="695.8" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(695.8,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:50</text>
+<rect x="729.6" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="753.0" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(753.0,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">09:55</text>
+<rect x="786.8" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="810.2" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(810.2,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">10:00</text>
+<rect x="844.0" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="867.4" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(867.4,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">10:05</text>
+<rect x="901.2" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="924.6" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(924.6,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">10:10</text>
+<rect x="958.4" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="981.8" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(981.8,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">10:15</text>
+<rect x="1015.6" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="1039.0" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(1039.0,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">10:20</text>
+<rect x="1072.8" y="225.0" width="46.8" height="400.0" rx="8" fill="#00B8D4"/>
+<text x="1096.2" y="217.0" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">40</text>
+<text transform="translate(1096.2,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">10:25</text>
+<line x1="90" x2="1130" y1="625" y2="625" stroke="#1F2937" stroke-width="1.5"/>
+</svg>

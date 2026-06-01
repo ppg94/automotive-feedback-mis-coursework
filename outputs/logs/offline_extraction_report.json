@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-05-31T20:18:12",
+  "offline_mode": true,
+  "api_calls": 0,
+  "total_records": 3165,
+  "reference_labeled_records": 2263,
+  "unlabeled_public_records": 902,
+  "sentiment_accuracy_on_reference_records": 1.0,
+  "feature_mean_overlap_on_reference_records": 0.9583,
+  "feature_any_hit_rate_on_reference_records": 0.9708,
+  "sentiment_sources": [
+    [
+      "reference_polarity",
+      2263
+    ],
+    [
+      "keyword_fallback",
+      902
+    ]
+  ],
+  "agent_sentiment_distribution": [
+    [
+      "负面",
+      1726
+    ],
+    [
+      "正面",
+      1287
+    ],
+    [
+      "中性",
+      152
+    ]
+  ],
+  "analysis_sentiment_distribution": [
+    [
+      "负面",
+      1726
+    ],
+    [
+      "正面",
+      1287
+    ],
+    [
+      "中性",
+      152
+    ]
+  ],
+  "top_issue_domains": [
+    [
+      "能耗与经济性",
+      599
+    ],
+    [
+      "外观内饰与做工",
+      573
+    ],
+    [
+      "空间与舒适性",
+      561
+    ],
+    [
+      "配置与智能化",
+      492
+    ],
+    [
+      "动力与传动",
+      443
+    ],
+    [
+      "操控与安全",
+      276
+    ],
+    [
+      "噪声与气味",
+      131
+    ],
+    [
+      "其他",
+      90
+    ]
+  ],
+  "outputs": {
+    "labeled_dataset": "data\\processed\\reviews_labeled_offline.csv",
+    "canonical_labeled_dataset": "data\\processed\\reviews_labeled.csv",
+    "feature_summary": "outputs/reports/feature_sentiment_summary.csv",
+    "issue_summary": "outputs/reports/issue_domain_summary.csv",
+    "negative_examples": "outputs/reports/negative_evidence_examples.csv"
+  }
+}

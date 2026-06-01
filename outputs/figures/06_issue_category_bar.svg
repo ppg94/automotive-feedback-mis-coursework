@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#FFFFFF"/>
+<text x="40" y="48" font-family="Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#1F2937">负面问题类别分布</text>
+<text x="42" y="78" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#6B7280">将用户抱怨组织为可管理的问题类型</text>
+<text x="234" y="131" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">空间与乘坐舒适</text>
+<rect x="250" y="115" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="115" width="589.9" height="22" rx="8" fill="#FF1744"/>
+<text x="849.9" y="131" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">347</text>
+<text x="234" y="165" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">异响噪声与气味</text>
+<rect x="250" y="149" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="149" width="498.1" height="22" rx="8" fill="#2979FF"/>
+<text x="758.1" y="165" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">293</text>
+<text x="234" y="199" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">低速顿挫与动力响应</text>
+<rect x="250" y="183" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="183" width="445.4" height="22" rx="8" fill="#00C853"/>
+<text x="705.4" y="199" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">262</text>
+<text x="234" y="233" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">配置缺失与智能化不足</text>
+<rect x="250" y="217" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="217" width="430.1" height="22" rx="8" fill="#FFAB00"/>
+<text x="690.1" y="233" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">253</text>
+<text x="234" y="267" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">其他问题</text>
+<rect x="250" y="251" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="251" width="357.0" height="22" rx="8" fill="#AA00FF"/>
+<text x="617.0" y="267" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">210</text>
+<text x="234" y="301" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">油耗与使用成本</text>
+<rect x="250" y="285" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="285" width="299.2" height="22" rx="8" fill="#00B8D4"/>
+<text x="559.2" y="301" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">176</text>
+<text x="234" y="335" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">外观内饰与做工材料</text>
+<rect x="250" y="319" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="319" width="183.6" height="22" rx="8" fill="#FF6D00"/>
+<text x="443.6" y="335" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">108</text>
+<text x="234" y="369" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">安全操控与底盘制动</text>
+<rect x="250" y="353" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="353" width="130.9" height="22" rx="8" fill="#F50057"/>
+<text x="390.9" y="369" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">77</text>
+</svg>

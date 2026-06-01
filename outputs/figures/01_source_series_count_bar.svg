@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#FFFFFF"/>
+<text x="40" y="48" font-family="Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#1F2937">数据来源与车型构成</text>
+<text x="42" y="78" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#6B7280">证明实验数据规模超过1000条，并区分基础语料与迈腾案例语料</text>
+<line x1="90" x2="1130" y1="625.0" y2="625.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="630.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">0</text>
+<line x1="90" x2="1130" y1="525.0" y2="525.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="530.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">600</text>
+<line x1="90" x2="1130" y1="425.0" y2="425.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="430.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">1200</text>
+<line x1="90" x2="1130" y1="325.0" y2="325.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="330.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">1800</text>
+<line x1="90" x2="1130" y1="225.0" y2="225.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="230.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">2400</text>
+<line x1="90" x2="1130" y1="125.0" y2="125.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="78" y="130.0" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#6B7280">3000</text>
+<rect x="110.8" y="282.2" width="92.4" height="342.8" rx="8" fill="#00B8D4"/>
+<text x="157.0" y="274.2" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">2057</text>
+<text transform="translate(157.0,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">基础语料
+多车型汽车口碑</text>
+<rect x="224.0" y="621.7" width="92.4" height="3.3" rx="8" fill="#AA00FF"/>
+<text x="270.3" y="613.7" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">20</text>
+<text transform="translate(270.3,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">网页语料
+凯美瑞</text>
+<rect x="337.3" y="587.2" width="92.4" height="37.8" rx="8" fill="#FFAB00"/>
+<text x="383.5" y="579.2" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">227</text>
+<text transform="translate(383.5,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">网页语料
+君越</text>
+<rect x="450.5" y="622.8" width="92.4" height="2.2" rx="8" fill="#00B8D4"/>
+<text x="496.8" y="614.8" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">13</text>
+<text transform="translate(496.8,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">网页语料
+天籁</text>
+<rect x="563.8" y="620.2" width="92.4" height="4.8" rx="8" fill="#AA00FF"/>
+<text x="610.0" y="612.2" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">29</text>
+<text transform="translate(610.0,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">网页语料
+奥迪A4L</text>
+<rect x="677.0" y="574.8" width="92.4" height="50.2" rx="8" fill="#FFAB00"/>
+<text x="723.2" y="566.8" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">301</text>
+<text transform="translate(723.2,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">网页语料
+帕萨特</text>
+<rect x="790.3" y="577.2" width="92.4" height="47.8" rx="8" fill="#00B8D4"/>
+<text x="836.5" y="569.2" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">287</text>
+<text transform="translate(836.5,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">网页语料
+迈腾</text>
+<rect x="903.5" y="620.8" width="92.4" height="4.2" rx="8" fill="#AA00FF"/>
+<text x="949.7" y="612.8" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">25</text>
+<text transform="translate(949.7,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">网页语料
+雅阁</text>
+<rect x="1016.8" y="590.7" width="92.4" height="34.3" rx="8" fill="#FFAB00"/>
+<text x="1063.0" y="582.7" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2937">206</text>
+<text transform="translate(1063.0,653) rotate(32)" text-anchor="start" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#1F2937">案例语料
+迈腾</text>
+<line x1="90" x2="1130" y1="625" y2="625" stroke="#1F2937" stroke-width="1.5"/>
+</svg>

@@ -1,202 +1,135 @@
-# Pattern-Guided Implicit Sentiment Joint Extraction for Automotive User Feedback
+# Automotive Feedback MIS Coursework
 
-![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-blue.svg)
-![Task](https://img.shields.io/badge/task-implicit%20sentiment%20analysis-green.svg)
-![Domain](https://img.shields.io/badge/domain-automotive%20reviews-orange.svg)
+汽车用户反馈信息资源挖掘与管理决策支持课程项目。
 
-This repository contains the code and sample data for **Pattern-Guided Implicit Sentiment Analysis**, a knowledge-augmented prompting pipeline for automotive user feedback. The project focuses on reviews where user sentiment is often implied through domain-specific expressions such as vehicle components, driving experience, defects, configuration, or maintenance-related terms.
+本项目按“信息资源管理”课程作业组织，重点展示从公开汽车口碑数据到管理决策信息的完整过程：数据整理、信息抽取、问题聚类、统计分析、图表输出和管理建议。默认实验完全离线运行，不需要外部API key。
 
-The repository supports three related tasks:
+## 项目目标
 
-- Binary sentiment classification for automotive reviews.
-- Aspect-sentiment joint extraction, where each review is mapped to a standardized automotive feature and a sentiment label.
-- Negative feedback clustering, where LLMs discover and summarize recurring product issue categories.
+- 将汽车用户评论从非结构化文本整理为结构化信息资源。
+- 抽取产品特征、情感倾向、问题类别、证据词和管理建议。
+- 构建1000条以上实验数据集，保留清洗、抽取和分析过程日志。
+- 生成可直接放入课程报告/PPT的高饱和统计图表。
 
-## Paper
+## 当前实验结果
 
-This code accompanies the SAE Technical Paper:
+已生成：
 
-**Pattern-Guided Implicit Sentiment Analysis: Knowledge-Augmented Prompting with Aspect-Sentiment Joint Extraction for Automotive User Feedback**
+- 实验数据：3165条评论。
+- 数据来源：2263条本地标注语料 + 902条公开网页口碑语料。
+- 情感结构：负面1726条，正面1287条，中性152条。
+- 离线模式：外部API调用次数为0。
+- 图表资产：17张PNG图和14张SVG图。
+- Word报告：已生成完整课程报告，包含过程留痕、课堂知识映射、小组贡献说明和实验结果。
 
-Gengjia Chang, Zuxing Deng, Aonan Ma, Jiangqi Yao, Xiaojian Li, and Ling Li
-
-SAE Technical Paper 2026-99-0753, 2026
-
-DOI: [10.4271/2026-99-0753](https://doi.org/10.4271/2026-99-0753)
-
-The paper reports experiments on a corpus of 2,062 Chinese automotive feedback samples and a case study on Volkswagen Magotan negative reviews.
-
-## Repository Structure
+## 目录结构
 
 ```text
 .
-├── api.py                         # LLM few-shot binary sentiment classification
-├── baseline_1.py                  # Local model zero-shot sentiment baseline
-├── baseline_2.py                  # Local model fine-tuning sentiment baseline
-├── feature_extract2.py            # Main aspect-sentiment joint extraction pipeline
-├── feature_extract2_noCoT.py      # No-CoT variant for joint extraction experiments
-├── clustering.py                  # Two-stage negative feedback discovery and clustering
-├── ensure.py                      # Evaluation utility for saved LLM JSON responses
-├── get_dict.py                    # Builds features_list.json from the annotated dataset
-├── features_list.json             # Standardized automotive feature vocabulary
-├── test.xlsx                      # Main annotated review dataset
-├── maiteng_2020_TSI.xlsx          # Magotan case-study dataset
-└── product_issue_leaderboard.csv  # Example aggregated issue leaderboard
+├── configs/
+│   ├── issue_taxonomy.json
+│   └── prompt_templates/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── docs/
+│   ├── coursework_project_plan.md
+│   ├── data_collection_notes.md
+│   ├── experiment_results.md
+│   └── process_log.md
+├── outputs/
+│   ├── figures/
+│   ├── logs/
+│   └── reports/
+├── scripts/
+│   ├── 01_build_coursework_dataset.py
+│   ├── 02_offline_agent_extract.py
+│   ├── 03_build_experiment_assets.py
+│   ├── 04_collect_public_reviews.py
+│   ├── 05_build_course_report.py
+│   ├── 06_build_enhanced_course_report.py
+│   └── run_all.py
+├── output/
+│   └── doc/
+├── features_list.json
+├── test.xlsx
+└── maiteng_2020_TSI.xlsx
 ```
 
-## Data Format
-
-The scripts expect Excel files with the following columns:
-
-| Column | Description |
-| --- | --- |
-| `comment` | Raw user review text. |
-| `feature` | Ground-truth automotive feature or aspect. Multiple features may be comma-separated. |
-| `featureNum` | Number of annotated features in `feature`. |
-| `polarity` | Sentiment label. Positive values are positive, negative values are negative, and `0` is neutral. |
-
-`test.xlsx` contains 2,062 annotated samples. `maiteng_2020_TSI.xlsx` is used by `clustering.py` for the Magotan case study.
-
-## Installation
-
-Create an environment and install the Python dependencies:
+## 快速运行
 
 ```bash
-python -m venv .venv
-
-# Windows
-.\.venv\Scripts\activate
-
-# macOS/Linux
-source .venv/bin/activate
-
-python -m pip install -U pip
-python -m pip install pandas numpy scikit-learn torch transformers datasets openai tqdm openpyxl
+python scripts/run_all.py
 ```
 
-The LLM scripts use an OpenAI-compatible API client. By default, they point to the DashScope compatible endpoint:
-
-```python
-client = OpenAI(
-    api_key="",
-    base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
-)
-```
-
-Before running LLM-based experiments, set your API key in the corresponding script. Do not commit private keys to the repository.
-
-## Quick Start
-
-### 1. Generate or refresh the feature vocabulary
-
-`feature_extract2.py` uses a fixed candidate feature list. To rebuild it from `test.xlsx`, run:
+或者分步运行：
 
 ```bash
-python get_dict.py
+python scripts/01_build_coursework_dataset.py
+python scripts/02_offline_agent_extract.py
+python scripts/03_build_experiment_assets.py
+python scripts/06_build_enhanced_course_report.py
 ```
 
-This writes `features_list.json`.
-
-### 2. Run LLM few-shot sentiment classification
+如需重新采集公开网页口碑数据，先执行：
 
 ```bash
-python api.py
+python scripts/04_collect_public_reviews.py
 ```
 
-This script runs 10-fold stratified cross-validation over `test.xlsx`, samples few-shot examples from each training fold, and reports accuracy plus a classification report.
+## 核心输出
 
-### 3. Run local sentiment baselines
+数据：
 
-```bash
-python baseline_1.py
-python baseline_2.py
-```
+- `data/processed/reviews_1000plus_clean.csv`
+- `data/processed/reviews_labeled.csv`
+- `data/processed/demo_reviews.csv`
 
-Update the local model and data paths inside the scripts before running:
+日志：
 
-- `baseline_1.py`: `data_path`, `local_model_path`
-- `baseline_2.py`: `data_path`, `local_model_path`
+- `outputs/logs/cleaning_report.json`
+- `outputs/logs/public_crawl_log.csv`
+- `outputs/logs/offline_extraction_report.json`
+- `outputs/logs/extraction_process_log.csv`
+- `outputs/logs/experiment_assets_report.json`
 
-`baseline_1.py` evaluates a local classifier without fine-tuning. `baseline_2.py` fine-tunes a local Transformer model under 10-fold cross-validation.
+报告表：
 
-### 4. Run aspect-sentiment joint extraction
+- `outputs/reports/data_overview.csv`
+- `outputs/reports/cleaning_summary.csv`
+- `outputs/reports/negative_issue_leaderboard.csv`
+- `outputs/reports/management_priority_table.csv`
+- `outputs/reports/typical_review_examples.csv`
 
-```bash
-python feature_extract2.py
-```
+图表：
 
-The pipeline performs feature selection and sentiment classification in one JSON-formatted LLM response. It uses:
+- `outputs/figures/02_sentiment_distribution_bar.png`
+- `outputs/figures/07_text_length_by_sentiment_boxplot.png`
+- `outputs/figures/11_feature_sentiment_heatmap.png`
+- `outputs/figures/14_management_priority_quadrant.png`
 
-- `test.xlsx` as the annotated dataset.
-- `features_list.json` as the standardized candidate feature list.
-- 10-fold stratified cross-validation.
-- Few-shot prompting with positive and negative examples from each training fold.
+完整图表清单见：
 
-Main outputs:
+- `outputs/reports/experiment_summary.md`
 
-- `llm_responses/`: raw LLM responses per fold.
-- `results/scored_enhance.txt`: sentiment, feature, and end-to-end accuracy report.
-- `product_issue_leaderboard.csv`: aggregated feature-level positive/negative counts.
+Word报告：
 
-To run the no-CoT variant:
+- `output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程报告.docx`
 
-```bash
-python feature_extract2_noCoT.py
-```
+## 方法说明
 
-### 5. Run negative feedback clustering
+项目默认使用“离线信息抽取器”完成结构化处理：
 
-```bash
-python clustering.py
-```
+- 已有极性字段时，优先使用参考极性作为情感标签。
+- 产品特征从`features_list.json`标准词表中匹配。
+- 问题类别按`configs/issue_taxonomy.json`映射。
+- 对没有明确标注的新评论，使用关键词和否定规则作为fallback。
+- 每条记录输出证据词、置信度、严重度和管理建议。
 
-`clustering.py` uses `maiteng_2020_TSI.xlsx` and performs a two-stage workflow:
+这种设计便于课堂作业展示过程留痕：规则可解释、字段可审计、结果可复现。
 
-1. The LLM reads all negative comments and discovers major issue categories.
-2. Each negative comment is classified into one discovered category or `其他问题`.
+## 发布前注意
 
-The report is saved under `results/`.
-
-## Example Output
-
-`product_issue_leaderboard.csv` aggregates predicted feature-sentiment pairs into issue-level counts:
-
-| pred_feature | 正面 | 负面 | 总计 | 负面比例 |
-| --- | ---: | ---: | ---: | ---: |
-| 油耗 | 69 | 76 | 145 | 0.52 |
-| 发动机 | 6 | 42 | 48 | 0.88 |
-| 后备箱 | 8 | 38 | 46 | 0.83 |
-| 配置 | 16 | 36 | 52 | 0.69 |
-| 刹车 | 1 | 31 | 32 | 0.97 |
-
-This output can be used to identify high-frequency negative product issues and prioritize quality improvement or market analysis.
-
-## Evaluation Notes
-
-The joint extraction scripts report three metrics:
-
-- **Sentiment Accuracy**: whether the predicted sentiment matches the ground-truth polarity.
-- **Feature Accuracy**: flexible feature matching between predicted and annotated feature sets.
-- **End-to-End Accuracy**: feature match weighted by correct sentiment prediction.
-
-`ensure.py` can evaluate saved LLM response logs. Set `TXT_FILE_PATH` to the target response file and run:
-
-```bash
-python ensure.py
-```
-
-## Citation
-
-If this repository helps your research, please cite:
-
-```bibtex
-@techreport{Chang2026PatternGuidedIS,
-  title = {Pattern-Guided Implicit Sentiment Analysis: Knowledge-Augmented Prompting with Aspect-Sentiment Joint Extraction for Automotive User Feedback},
-  author = {Chang, Gengjia and Deng, Zuxing and Ma, Aonan and Yao, Jiangqi and Li, Xiaojian and Li, Ling},
-  institution = {SAE International},
-  number = {2026-99-0753},
-  year = {2026},
-  doi = {10.4271/2026-99-0753},
-  url = {https://doi.org/10.4271/2026-99-0753}
-}
-```
+- 不提交任何API key或个人隐私信息。
+- 若后续继续采集公开网页数据，需要记录来源URL、采集时间和清洗过程。
+- 课程报告重点写信息资源管理流程、课堂知识映射和项目完成过程，不只写模型指标。

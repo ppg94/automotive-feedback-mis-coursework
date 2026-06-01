@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820">
+<rect width="1200" height="820" fill="#FFFFFF"/>
+<text x="40" y="48" font-family="Microsoft YaHei, Arial, sans-serif" font-size="30" font-weight="800" fill="#1F2937">负面比例最高的产品特征</text>
+<text x="42" y="78" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#6B7280">只展示样本数不少于8条的特征，避免极小样本误导</text>
+<text x="234" y="131" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">油门</text>
+<rect x="250" y="115" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="115" width="425.0" height="22" rx="8" fill="#FF1744"/>
+<text x="685.0" y="131" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">1</text>
+<text x="234" y="165" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">离合</text>
+<rect x="250" y="149" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="149" width="425.0" height="22" rx="8" fill="#2979FF"/>
+<text x="685.0" y="165" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">1</text>
+<text x="234" y="199" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">后视镜</text>
+<rect x="250" y="183" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="183" width="407.3" height="22" rx="8" fill="#00C853"/>
+<text x="667.3" y="199" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">95.8%</text>
+<text x="234" y="233" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">车窗</text>
+<rect x="250" y="217" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="217" width="402.6" height="22" rx="8" fill="#FFAB00"/>
+<text x="662.6" y="233" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">94.7%</text>
+<text x="234" y="267" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">导航</text>
+<rect x="250" y="251" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="251" width="400.0" height="22" rx="8" fill="#AA00FF"/>
+<text x="660.0" y="267" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">94.1%</text>
+<text x="234" y="301" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">车灯</text>
+<rect x="250" y="285" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="285" width="382.5" height="22" rx="8" fill="#00B8D4"/>
+<text x="642.5" y="301" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">90.0%</text>
+<text x="234" y="335" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">空调</text>
+<rect x="250" y="319" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="319" width="381.4" height="22" rx="8" fill="#FF6D00"/>
+<text x="641.4" y="335" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">89.7%</text>
+<text x="234" y="369" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">声音</text>
+<rect x="250" y="353" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="353" width="379.5" height="22" rx="8" fill="#F50057"/>
+<text x="639.5" y="369" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">89.3%</text>
+<text x="234" y="403" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">轮胎</text>
+<rect x="250" y="387" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="387" width="379.1" height="22" rx="8" fill="#00BFA5"/>
+<text x="639.1" y="403" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">89.2%</text>
+<text x="234" y="437" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">车门</text>
+<rect x="250" y="421" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="421" width="371.9" height="22" rx="8" fill="#3D5AFE"/>
+<text x="631.9" y="437" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">87.5%</text>
+<text x="234" y="471" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">悬架</text>
+<rect x="250" y="455" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="455" width="364.3" height="22" rx="8" fill="#FF1744"/>
+<text x="624.3" y="471" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">85.7%</text>
+<text x="234" y="505" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">减震</text>
+<rect x="250" y="489" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="489" width="359.6" height="22" rx="8" fill="#2979FF"/>
+<text x="619.6" y="505" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">84.6%</text>
+<text x="234" y="539" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">速度</text>
+<rect x="250" y="523" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="523" width="359.6" height="22" rx="8" fill="#00C853"/>
+<text x="619.6" y="539" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">84.6%</text>
+<text x="234" y="573" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">味道</text>
+<rect x="250" y="557" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="557" width="354.2" height="22" rx="8" fill="#FFAB00"/>
+<text x="614.2" y="573" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">83.3%</text>
+<text x="234" y="607" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">雾灯</text>
+<rect x="250" y="591" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="591" width="354.2" height="22" rx="8" fill="#AA00FF"/>
+<text x="614.2" y="607" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">83.3%</text>
+<text x="234" y="641" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">座椅</text>
+<rect x="250" y="625" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="625" width="352.4" height="22" rx="8" fill="#00B8D4"/>
+<text x="612.4" y="641" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">82.9%</text>
+<text x="234" y="675" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">大灯</text>
+<rect x="250" y="659" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="659" width="352.1" height="22" rx="8" fill="#FF6D00"/>
+<text x="612.1" y="675" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">82.9%</text>
+<text x="234" y="709" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">车身</text>
+<rect x="250" y="693" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="693" width="351.1" height="22" rx="8" fill="#F50057"/>
+<text x="611.1" y="709" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">82.6%</text>
+<text x="234" y="743" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">后排</text>
+<rect x="250" y="727" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="727" width="347.4" height="22" rx="8" fill="#00BFA5"/>
+<text x="607.4" y="743" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">81.7%</text>
+<text x="234" y="777" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1F2937">天窗</text>
+<rect x="250" y="761" width="850" height="22" rx="8" fill="#F3F4F6"/>
+<rect x="250" y="761" width="346.7" height="22" rx="8" fill="#3D5AFE"/>
+<text x="606.7" y="777" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1F2937">81.6%</text>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-05-31T20:18:11",
+  "input_files": [
+    "test.xlsx",
+    "maiteng_2020_TSI.xlsx",
+    "data/raw/dongchedi_public_reviews.csv"
+  ],
+  "rows_before_cleaning": 3176,
+  "rows_after_nonempty_filter": 3176,
+  "rows_after_deduplication": 3165,
+  "final_rows": 3165,
+  "meets_1000_plus_requirement": true,
+  "reference_sentiment_distribution": {
+    "负面": 1563,
+    "正面": 700
+  },
+  "source_distribution": {
+    "基础汽车口碑语料": 2057,
+    "懂车帝公开口碑语料": 902,
+    "迈腾案例语料": 206
+  },
+  "public_review_rows": 902,
+  "case_study_rows": 493,
+  "outputs": {
+    "raw_combined": "data\\raw\\coursework_local_sources_combined.csv",
+    "clean_dataset": "data\\processed\\reviews_1000plus_clean.csv",
+    "demo_dataset": "data\\processed\\demo_reviews.csv"
+  }
+}
