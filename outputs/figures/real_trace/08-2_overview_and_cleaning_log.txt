@@ -1,0 +1,22 @@
+PS> Read outputs/reports/data_overview.csv
+总评论数               3165.0
+数据源数量              3.0
+车系数量               8.0
+负面评论数              1726.0
+正面评论数              1287.0
+中性评论数              152.0
+平均文本长度             167.29
+平均抽取置信度            0.7739
+
+PS> Read outputs/logs/cleaning_report.json (selected fields)
+generated_at                     2026-05-31T20:18:11
+rows_before_cleaning             3176
+rows_after_nonempty_filter       3176
+rows_after_deduplication         3165
+final_rows                       3165
+public_review_rows               902
+meets_1000_plus_requirement      True
+source_distribution:
+  基础汽车口碑语料: 2057
+  懂车帝公开口碑语料: 902
+  迈腾案例语料: 206

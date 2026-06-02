@@ -1,0 +1,18 @@
+PS> git remote -v
+origin	https://github.com/ppg94/automotive-feedback-mis-coursework.git (fetch)
+origin	https://github.com/ppg94/automotive-feedback-mis-coursework.git (push)
+upstream-original	https://github.com/ppg94/Implicit-Sentiment-Joint-Extraction-Automotive.git (fetch)
+upstream-original	https://github.com/ppg94/Implicit-Sentiment-Joint-Extraction-Automotive.git (push)
+
+PS> git branch -vv
+* main 6c28342 [origin/main: ahead 3] Add final expanded coursework report
+
+PS> git log --oneline --decorate -8
+6c28342 (HEAD -> main) Add final expanded coursework report
+caf70bd Add template-based coursework report
+5054e42 Correct course instructor reference
+97c92d1 (origin/main) Adapt automotive feedback project for MIS coursework
+230f0a0 (upstream-original/main, upstream-original/HEAD) Update README for SAE paper
+f67a011 Update README.md
+42703fa Update README.md
+4ce570b Update README.md

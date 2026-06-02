@@ -1,0 +1,12 @@
+PS> python scripts\07_build_template_coursework_report.py
+[exit code] 0
+F:\本科\管理信息系统\管理信息_课程报告\Implicit-Sentiment-Joint-Extraction-Automotive\output\doc\汽车用户反馈信息资源挖掘与管理决策支持课程作业_最终版.docx
+
+PS> python structural_check_optimized_docx.py
+file = 汽车用户反馈信息资源挖掘与管理决策支持课程作业_优化版.docx
+python-docx paragraphs = 287
+tables = 20
+figure captions = 17
+table captions = 14
+Word drawings/media files = 17/17
+OMML formulas = 5

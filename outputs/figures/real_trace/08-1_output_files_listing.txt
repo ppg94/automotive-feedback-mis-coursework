@@ -1,0 +1,25 @@
+PS> List key generated files
+directory          name                                              bytes  modified
+------------------------------------------------------------------------------------------
+data/processed     .gitkeep                                              1  2026-05-31 17:58
+data/processed     demo_reviews.csv                                 57,765  2026-05-31 20:18
+data/processed     reviews_1000plus_clean.csv                    3,629,607  2026-05-31 20:18
+data/processed     reviews_labeled.csv                           4,909,082  2026-05-31 20:18
+data/processed     reviews_labeled_offline.csv                   4,909,082  2026-05-31 20:18
+outputs/logs       .gitkeep                                              1  2026-05-31 17:58
+outputs/logs       cleaning_report.json                                846  2026-05-31 20:18
+outputs/logs       experiment_assets_report.json                     2,096  2026-05-31 20:20
+outputs/logs       extraction_process_log.csv                    2,053,032  2026-05-31 20:18
+outputs/logs       offline_extraction_report.json                    1,675  2026-05-31 20:18
+outputs/logs       public_crawl_log.csv                             23,592  2026-05-31 20:18
+outputs/reports    .gitkeep                                              1  2026-05-31 18:10
+outputs/reports    cleaning_summary.csv                                 98  2026-05-31 20:20
+outputs/reports    data_overview.csv                                   205  2026-05-31 20:20
+outputs/reports    experiment_summary.md                             2,012  2026-05-31 20:20
+outputs/reports    feature_sentiment_summary.csv                     3,298  2026-05-31 20:18
+outputs/reports    issue_category_analysis.csv                       3,563  2026-05-31 20:20
+outputs/reports    issue_domain_summary.csv                          3,478  2026-05-31 20:18
+outputs/reports    management_priority_table.csv                    22,448  2026-05-31 20:20
+outputs/reports    negative_evidence_examples.csv                   18,886  2026-05-31 20:18
+outputs/reports    negative_issue_leaderboard.csv                    4,140  2026-05-31 20:20
+outputs/reports    typical_review_examples.csv                      22,565  2026-05-31 20:20

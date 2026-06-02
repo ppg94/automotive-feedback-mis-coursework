@@ -1,0 +1,28 @@
+PS> git -c core.quotepath=false status --short --branch
+## main...origin/main [ahead 3]
+ M output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程作业_最终版.docx
+ M outputs/figures/15_dikw_course_mapping.png
+ M outputs/figures/16_project_lifecycle_process.png
+ M outputs/figures/17_management_service_framework.png
+ M outputs/figures/work_trace/01_code_run_result.png
+ M outputs/figures/work_trace/02_output_files_result.png
+ M outputs/figures/work_trace/03_public_review_collection.png
+ M outputs/figures/work_trace/04_github_repository_record.png
+?? output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程作业_优化版.docx
+?? outputs/figures/real_trace/
+
+PS> git log --oneline --decorate -8
+6c28342 (HEAD -> main) Add final expanded coursework report
+caf70bd Add template-based coursework report
+5054e42 Correct course instructor reference
+97c92d1 (origin/main) Adapt automotive feedback project for MIS coursework
+230f0a0 (upstream-original/main, upstream-original/HEAD) Update README for SAE paper
+f67a011 Update README.md
+42703fa Update README.md
+4ce570b Update README.md
+
+PS> List output/doc/*.docx
+汽车用户反馈信息资源挖掘与管理决策支持课程作业_最终版.docx | 1,892,355 bytes | 2026-06-02 23:51:12
+汽车用户反馈信息资源挖掘与管理决策支持课程作业_优化版.docx | 3,593,968 bytes | 2026-06-02 23:50:42
+汽车用户反馈信息资源挖掘与管理决策支持课程作业_模板版.docx | 1,341,816 bytes | 2026-06-01 21:55:44
+汽车用户反馈信息资源挖掘与管理决策支持课程报告.docx | 1,363,017 bytes | 2026-06-01 18:16:06

@@ -19,8 +19,8 @@
 - 数据来源：2263条本地标注语料 + 902条公开网页口碑语料。
 - 情感结构：负面1726条，正面1287条，中性152条。
 - 离线模式：外部API调用次数为0。
-- 图表资产：17张PNG图和14张SVG图。
-- Word报告：已生成完整课程报告，包含过程留痕、课堂知识映射、小组贡献说明和实验结果。
+- 图表资产：统计图、课程知识映射图、过程留痕截图和公开采集日志截图。
+- Word报告：已生成完整课程报告，包含过程留痕、课堂知识映射、小组贡献说明、实验结果和真实运行截图。
 
 ## 目录结构
 
@@ -48,6 +48,8 @@
 │   ├── 04_collect_public_reviews.py
 │   ├── 05_build_course_report.py
 │   ├── 06_build_enhanced_course_report.py
+│   ├── 07_build_template_coursework_report.py
+│   ├── 08_insert_real_trace_screenshots.py
 │   └── run_all.py
 ├── output/
 │   └── doc/
@@ -117,6 +119,7 @@ Word报告：
 - `output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程报告.docx`
 - `output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程作业_模板版.docx`
 - `output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程作业_最终版.docx`
+- `output/doc/汽车用户反馈信息资源挖掘与管理决策支持课程作业_优化版_真实留痕版.docx`
 
 ## 方法说明
 
